@@ -1,5 +1,10 @@
 # A self-hosted multi-agent knowledge stack: postgres-canonical, peer-attributed, locally-inferenced
 
+> **What's here:** architecture explainer (this file), reproducible schema kit
+> (`schema/`), and a roadmap for what's coming next (`ROADMAP.md`). The schema
+> is shipped — eight idempotent SQL files that produce the canonical core
+> against a fresh PostgreSQL 18+ database.
+
 ## Premise
 
 The database is the single source of truth for durable agent memory; markdown is a regenerated mirror, never canon. Every fact, project state, communication channel, rule, and policy lives as rows. Files on disk that look authoritative are deterministic outputs of a generator that reads the database — and every such file carries an explicit notice declaring the database canonical.
